@@ -1,1 +1,3 @@
 Welcome to the Blockchain-JobMarket wiki!
+Blockchain is wildly considered to be a disruptive technology. Analysts compare the current state of blockchains to be at the stage in which internet was in the early 1990's. Hence we feel its important for our technologists to be ready to ride this wave.
+With the intent of proliferating blockchains and cryptocurrencies in the YIT community, we are developing this project to build a platform on blockchains to allow freelancers, job seekers, start ups and people who hire to list themselves connect and pay using cryptocurrencies.
